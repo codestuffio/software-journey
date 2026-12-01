@@ -64,7 +64,7 @@ jobs:
         run: bash .github/scripts/journey-release.sh
       - name: Upload exact request for review
         if: steps.prepare.outputs.preview == 'yes'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: walkthrough-approval
           path: ${{ runner.temp }}/journey-release/approval.json
@@ -110,7 +110,7 @@ jobs:
         run: bash .github/scripts/journey-release.sh
       - name: Upload complete walkthrough for publication
         if: steps.generate.outputs.ready == 'yes'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: approved-walkthrough
           path: ${{ runner.temp }}/journey-release/software-journey.md
