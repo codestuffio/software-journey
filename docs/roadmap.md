@@ -17,7 +17,7 @@ Stated in [product direction](product.md):
 Inferred, not written down as goals anywhere in the repository:
 
 - *Inferred from the November commits (#28, #32, #33):* walkthroughs that are generated per release, updated chapter by chapter, and published as a release asset from GitHub Actions.
-- *Inferred from work that is only in the owner's local checkout ([#39](https://github.com/codestuffio/software-journey/issues/39)):* opening any local repository directly in the web app, narrated walkthroughs with follow-up questions, GitHub issue and pull request evidence, and a player for published release walkthroughs.
+- *Inferred from walkthrough work that is not yet on a remote branch ([#39](https://github.com/codestuffio/software-journey/issues/39)):* further walkthrough features. They are described here once that work is pushed.
 - *Inferred from the 12 capability specs and 13 OpenSpec changes:* the repository also serves as a trial of spec-driven development with agents.
 
 Whether these become goals is an [open question](#open-questions-for-the-owner).
@@ -41,7 +41,7 @@ Aimed at the week of 2026-12-28.
 
 | Order | Work | Issue | Who |
 | --- | --- | --- | --- |
-| 1 | Push the walkthrough work that exists only in the owner's checkout, so it is backed up and reviewable. | [#39](https://github.com/codestuffio/software-journey/issues/39) | Owner |
+| 1 | Push the walkthrough work that is not yet on a remote branch, so it can be reviewed. | [#39](https://github.com/codestuffio/software-journey/issues/39) | Owner |
 | 2 | Clear the seven open Dependabot pull requests, the TanStack group first. Do this before the walkthrough work lands. | [#41](https://github.com/codestuffio/software-journey/issues/41) | Agent |
 | 3 | Archive the four completed OpenSpec changes so `openspec/specs/` matches `main`. | [#40](https://github.com/codestuffio/software-journey/issues/40) | Agent |
 | 4 | Correct `SECURITY.md`, `.env.example` and `docs/architecture.md`, which still describe the September scaffold. | [#42](https://github.com/codestuffio/software-journey/issues/42) | Agent |
@@ -50,9 +50,9 @@ Aimed at the week of 2026-12-28.
 
 | Work | Issue | Who |
 | --- | --- | --- |
-| Decide what happens to PR #31 and the `journey` branch; make `verify` a required check; remove merged branches; enable a private reporting channel. | [#44](https://github.com/codestuffio/software-journey/issues/44) | Owner |
+| Decide what happens to PR #31 and the `journey` branch; review the merge settings for `main`; remove merged branches; confirm the contact route in `SECURITY.md`. | [#44](https://github.com/codestuffio/software-journey/issues/44) | Owner |
 | Run one real answer-comparison trial, or drop the evaluation gate on purpose. | [#43](https://github.com/codestuffio/software-journey/issues/43) | Owner, then agent |
-| Land the release walkthrough player and whichever parts of the repository walkthrough slice the owner keeps, one pull request per OpenSpec change. | Not filed. Depends on [#39](https://github.com/codestuffio/software-journey/issues/39). | Agent with review |
+| Land whichever parts of the pushed walkthrough work the owner keeps, one pull request per OpenSpec change. | Not filed. Depends on [#39](https://github.com/codestuffio/software-journey/issues/39). | Agent with review |
 | Write acceptance records under `docs/acceptance/` for R10 to R12. | Not filed. | Agent |
 
 ### Later
@@ -152,14 +152,13 @@ Human-gated issues: [#39](https://github.com/codestuffio/software-journey/issues
 
 ## Open questions for the owner
 
-1. Is the walkthrough work in the local checkout meant to land? Five OpenSpec changes there have every task ticked (`open-repository-walkthrough`, `narrated-workflow-walkthrough`, `generate-follow-up-walkthrough`, `attach-github-evidence`, `branch-to-recorded-command-demo`), and a release walkthrough player sits on a separate local branch. None of it is on a remote. ([#39](https://github.com/codestuffio/software-journey/issues/39))
+1. Is the walkthrough work that is not yet on a remote branch meant to land, and which parts? ([#39](https://github.com/codestuffio/software-journey/issues/39))
 2. Which direction leads now: the local explorer and lesson, agent retrieval (and possibly an MCP adapter), or release walkthroughs generated in GitHub Actions? The Now list above assumes walkthroughs, because that is where all work since November went.
 3. Should the release walkthrough workflow become something other repositories can use, or stay a trial inside this one?
 4. Is [#31](https://github.com/codestuffio/software-journey/pull/31) meant to stay open as the change-plan trigger? ([#44](https://github.com/codestuffio/software-journey/issues/44))
 5. Will the live evaluation trial be run, with which provider and what budget? `explain` pins OpenAI `gpt-4.1-mini-2025-04-14`; the walkthrough planner prices against an Anthropic model. ([#43](https://github.com/codestuffio/software-journey/issues/43))
-6. The local slice contains recorded audio and video. May they be published under MIT, and do they belong in git or as release assets?
-7. The local checkout also holds an unstarted proposal, `hackathon-contribution-coach` (0 of 41 tasks). Keep it as a future direction or discard it?
-8. Is the project still active? Nothing has merged since 2026-11-17. If the walkthrough trial answered the question it was built to answer, this roadmap should say the project is paused and what resuming would involve.
+6. Which licence and which storage (git or release assets) apply to media files that a walkthrough needs?
+7. Is the project still active? Nothing has merged since 2026-11-17. If the walkthrough trial answered the question it was built to answer, this roadmap should say the project is paused and what resuming would involve.
 
 ## Architecture triggers
 
