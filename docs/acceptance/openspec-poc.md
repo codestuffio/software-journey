@@ -4,7 +4,7 @@ Date: 2026-09-20
 
 ## Target
 
-- Checkout: `/Users/adam/Documents/GitHub/OpenSpec`
+- Checkout: `/path/to/OpenSpec`
 - Committed `HEAD`: `bae58cf61479986431bb798acbe5a688a591c18c`
 - Local output: `.software-journey/poc/openspec/snapshot.json` (ignored; not committed)
 

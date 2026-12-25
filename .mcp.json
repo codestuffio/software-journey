@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "hindsight": {
+      "type": "http",
+      "url": "https://memory.codestuff.io/mcp/software-journey/",
+      "headers": { "Authorization": "Bearer ${HINDSIGHT_API_KEY}" }
+    }
+  }
+}

@@ -4,7 +4,7 @@ The local evaluator checks five fixed, source-cited OpenSpec onboarding question
 
 ```sh
 node apps/cli/dist/index.js evaluate \
-  --repository /Users/adam/Documents/GitHub/OpenSpec \
+  --repository /path/to/OpenSpec \
   --snapshot .software-journey/poc/openspec/snapshot.json \
   --bundle .software-journey/poc/openspec/workflow/workflow.json \
   --output .software-journey/poc/openspec/evaluation

@@ -17,6 +17,6 @@
 
 ## 4. OpenSpec POC and release verification
 
-- [x] 4.1 Generate the ignored OpenSpec workflow bundle from `/Users/adam/Documents/GitHub/OpenSpec` at the pinned commit and document the reproducible command, expected categories, and acceptance observations in `docs/acceptance`; verify no captured third-party source is tracked by Git.
+- [x] 4.1 Generate the ignored OpenSpec workflow bundle from `/path/to/OpenSpec` at the pinned commit and document the reproducible command, expected categories, and acceptance observations in `docs/acceptance`; verify no captured third-party source is tracked by Git.
 - [x] 4.2 Update R3 status and links in `docs/roadmap.md` to reflect the active workflow-trail change; verify the roadmap points at the change and retains R2's completed archive reference.
 - [x] 4.3 Run `pnpm verify`, `pnpm test:e2e`, and `openspec validate trace-openspec-change-workflow --strict --no-interactive`; record successful checks in the acceptance document.

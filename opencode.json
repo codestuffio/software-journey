@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "hindsight": {
+      "type": "remote",
+      "url": "https://memory.codestuff.io/mcp/software-journey/",
+      "enabled": true,
+      "headers": { "Authorization": "Bearer {env:HINDSIGHT_API_KEY}" }
+    }
+  }
+}

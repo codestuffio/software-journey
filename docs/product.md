@@ -21,6 +21,8 @@ An agent uses the same evidence through a compact manifest and bounded retrieval
 
 Code and documentation can disagree. Commit messages record author claims, not proof of intent. The application must distinguish observed facts, quoted documentation, inferred explanations, and unknowns. Missing evidence should remain visible.
 
+For teams using a `journey` branch, open the **Walkthrough change plan** in the PR’s Actions summary before reviewing the individual chapters. The plan shows which chapters need an update and which are candidates for reuse.
+
 ## Proposed milestones
 
 | Milestone | Deliverable | Acceptance signal |
@@ -55,7 +57,7 @@ Proposed pilot success: a developer can explain one workflow and identify a safe
 | Supported repositories | TypeScript/JavaScript first; generic text/docs and Git metadata for others | Language-aware indexing |
 | History default | Selected revision plus a bounded recent history; disclose shallow/missing history | Ingestion implementation |
 | Dirty working trees | Snapshot committed HEAD first and warn that uncommitted changes are excluded | Ingestion implementation |
-| Distribution license | Owner chooses before public distribution | Publication |
+| Distribution license | Settled on 2026-09-25: MIT (see [`LICENSE`](../LICENSE)) | — |
 
 ## Outside the first release
 
