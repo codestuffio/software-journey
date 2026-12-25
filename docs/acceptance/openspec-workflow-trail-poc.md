@@ -4,7 +4,7 @@ This acceptance check records one local-only journey for OpenSpec's `new change`
 
 ## Recorded target
 
-- Checkout: `/Users/adam/Documents/GitHub/OpenSpec`
+- Checkout: `/path/to/OpenSpec`
 - Commit: `bae58cf61479986431bb798acbe5a688a591c18c`
 - Workflow id: `openspec-new-change`
 - Snapshot: `.software-journey/poc/openspec/snapshot.json`
@@ -14,7 +14,7 @@ This acceptance check records one local-only journey for OpenSpec's `new change`
 ```sh
 pnpm build
 node apps/cli/dist/index.js trace \
-  --repository /Users/adam/Documents/GitHub/OpenSpec \
+  --repository /path/to/OpenSpec \
   --snapshot .software-journey/poc/openspec/snapshot.json \
   --workflow openspec-new-change \
   --output .software-journey/poc/openspec/workflow

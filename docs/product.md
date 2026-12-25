@@ -57,7 +57,7 @@ Proposed pilot success: a developer can explain one workflow and identify a safe
 | Supported repositories | TypeScript/JavaScript first; generic text/docs and Git metadata for others | Language-aware indexing |
 | History default | Selected revision plus a bounded recent history; disclose shallow/missing history | Ingestion implementation |
 | Dirty working trees | Snapshot committed HEAD first and warn that uncommitted changes are excluded | Ingestion implementation |
-| Distribution license | Owner chooses before public distribution | Publication |
+| Distribution license | Settled on 2026-09-25: MIT (see [`LICENSE`](../LICENSE)) | — |
 
 ## Outside the first release
 

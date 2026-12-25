@@ -1,0 +1,4 @@
+# Codex CLI, project scope (the project must be trusted in ~/.codex/config.toml).
+[mcp_servers.hindsight]
+url = "https://memory.codestuff.io/mcp/software-journey/"
+bearer_token_env_var = "HINDSIGHT_API_KEY"
